@@ -2,6 +2,8 @@
 
 If you want to help with adding support for your device, you can try adding it manually with this integration and provide diagnostics data.
 
+First, you have to install this repo https://github.com/GnoX/ha-ef-ble as HACS integration and install pre-release version [v0.16.0-a.2](https://github.com/GnoX/ha-ef-ble/releases/tag/v0.16.0-a.2).
+
 ## 1. Add Integration
 
 Click Add Integration
