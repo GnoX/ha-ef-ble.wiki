@@ -35,7 +35,7 @@ You can try enabling log option `Log device connection requests and responses`, 
 
 ## 3. Get Diagnostics Info
 
-Ideally, the device should have most of the available ports under load and be charging during the collection stage as this will definitely tell us what fields are being used (some of the disabled fields still show in the data as zeroes so its harder for us to pick fields).
+If possible, the device should have most of the available ports under load and be charging during the collection stage as this will definitely tell us what fields are being used (some of the disabled fields still show in the data as zeroes so its harder for us to pick fields).
 
 If the device was successfully created in HA, you can upload diagnostics data to the issue and that will help us add the support for the device. To get the diagnostics data, click on the newly created device, wait until Collecting diagnostics data sensor changes to done and click Download Diagnostics. 
 
