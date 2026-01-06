@@ -84,7 +84,7 @@ There are few types of common errors that can occur during connection:
 If you successfully added the device, go to the device page and wait until the sensor **Collecting diagnostics data** changes to **done**. Packets are stored in a bounded queue so packets are collected even after this sensor changes to **done**, just the old ones are being overriden. This means that diagnostics data changes in time and this can help with identification of fields. Try to have the device under load and mark what ports are being active when you download the data.
 
 > [!CAUTION]
-> Some devices may send identifying information about you in the messages such as time zone, serial numbers or in the worst case your full GPS information (i.e. SHP). If you don't want to risk sharing these publicly, you can send it as an email to `requests@gnox.dev` as an attachment or better as a password protected one time link through a service such as `onetimesecret.com`.
+> Some devices may send identifying information about you in the messages such as time zone, serial numbers or in the worst case your full GPS information (i.e. SHP). If you don't want to risk sharing these publicly, you can send it as an email to `requests@gnox.dev` as an attachment or better as a one time password protected link using service such as https://onetimesecret.com.
 
 <table>
   <tr align="center">
